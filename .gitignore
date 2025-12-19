@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE settings
+.idea/
+
+# Environment Variables (SECRETS) - IMPORTANT!
+.env
+
+# Database file (Personal Data)
+*.db
